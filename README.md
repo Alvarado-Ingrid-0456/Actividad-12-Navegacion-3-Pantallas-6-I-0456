@@ -16,8 +16,12 @@ For help getting started with Flutter development, view the
 samples, guidance on mobile development, and a full API reference.
 
 # WEB
+<img width="1226" height="744" alt="image" src="https://github.com/user-attachments/assets/d5d58583-77f4-43a8-b86a-7c72663179d7" />
+<img width="1226" height="792" alt="image" src="https://github.com/user-attachments/assets/0d0d8212-2ba0-4394-8da1-50297a5c9538" />
+<img width="1221" height="795" alt="image" src="https://github.com/user-attachments/assets/40124f4d-6aa3-4b55-917c-5ef7de609fd5" />
 
 # MÓVIL
+
 
 # Prompt
 
