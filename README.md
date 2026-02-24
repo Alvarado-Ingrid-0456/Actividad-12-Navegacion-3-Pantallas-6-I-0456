@@ -21,6 +21,9 @@ samples, guidance on mobile development, and a full API reference.
 <img width="1221" height="795" alt="image" src="https://github.com/user-attachments/assets/40124f4d-6aa3-4b55-917c-5ef7de609fd5" />
 
 # MÓVIL
+<img width="480" height="783" alt="image" src="https://github.com/user-attachments/assets/7758c9bf-94a0-4ec8-bfc7-97ef95cdff6c" />
+<img width="467" height="800" alt="image" src="https://github.com/user-attachments/assets/46465e91-7b43-46bf-a7ef-d21b20943f29" />
+<img width="472" height="793" alt="image" src="https://github.com/user-attachments/assets/93712cdd-9abf-4b29-b2fa-c69a2162e932" />
 
 
 # Prompt
