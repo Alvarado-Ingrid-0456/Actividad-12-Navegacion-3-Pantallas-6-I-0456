@@ -42,7 +42,7 @@ class LoginPage extends StatelessWidget {
               const SizedBox(height: 20),
 
               const Text(
-                "INICIA SESIÓN",
+                "INICIA SESIÓN Ingrid Alvarado",
                 style: TextStyle(
                   fontSize: 32,
                   fontWeight: FontWeight.bold,

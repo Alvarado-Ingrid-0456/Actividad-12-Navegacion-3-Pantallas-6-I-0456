@@ -42,7 +42,7 @@ class HomePage extends StatelessWidget {
             ),
             const SizedBox(width: 8),
             const Text(
-              "Papelería Cometa Alvarado",
+              "Papelería Cometa Alvarado 6°I",
               style: TextStyle(
                 color: Colors.white,
                 fontWeight: FontWeight.bold,
